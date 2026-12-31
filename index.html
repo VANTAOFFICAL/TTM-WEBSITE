@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1A0F2E" />
+  <title>The Tabor Market — Ghosts of Tabor Trading Community</title>
+  <meta name="description" content="The Tabor Market is the premier Discord trading community for Ghosts of Tabor. Trade weapons, gear, meds and loot with survivors across the Island of Tabor." />
+  <meta property="og:title" content="The Tabor Market" />
+  <meta property="og:description" content="The premier player-to-player trading community for Ghosts of Tabor VR. Weapons. Attachments. Meds. Gear. Everything in the zone has a price." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-mark">TMK–01</span>
+    <span class="nav-title">The Tabor Market</span>
+    <a href="#ban-appeal" class="nav-link">Ban Appeal</a>
+    <a href="https://discord.gg/wPSBreufM5" target="_blank" rel="noopener" class="nav-cta">Join Discord</a>
+  </nav>
+
+  <main id="main">
+  <!-- HERO -->
+  <header class="hero">
+    <canvas id="fog" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Ghosts of Tabor · Player Trading Community</p>
+      <h1 class="hero-headline" id="glitch-headline" data-text="THE TABOR MARKET">THE TABOR MARKET</h1>
+      <p class="hero-sub">
+        Tabor is contested territory. VOLK, GHOSTS, FENIX, and ZERO FOXTROT all have a stake in it.<br>
+        What you carry into the next raid determines if you walk out.
+      </p>
+      <a href="https://discord.gg/wPSBreufM5" target="_blank" rel="noopener" class="hero-btn">
+        Enter the Market <span class="btn-arrow">→</span>
+      </a>
+      <p class="hero-stat-row">
+        <span class="stat"><strong>Platform</strong> Meta / pcvr</span>
+        <span class="stat-div">·</span>
+        <span class="stat"><strong>Developer</strong>Combat Waffle Studios</span>
+        <span class="stat-div">·</span>
+        <span class="stat"><strong>Version</strong>0.13.0 Early Access</span>
+      </p>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">scroll ↓</div>
+  </header>
+
+  <!-- LORE BANNER -->
+  <div class="lore-banner">
+    <p class="lore-text">
+      <span>2042 — VOLK overthrows the Russian capital, marches west to expose government experiments on its own citizens</span>
+      <span class="lore-div">·</span>
+      <span>NATO deploys Special Forces — the GHOSTS — to gather intel on VOLK and the rumored AdvantEDGE experiments</span>
+      <span class="lore-div">·</span>
+      <span>2044 — A rogue tactical nuke strikes the Island of Tabor, revealing the hidden AdvantEDGE Research Corp facility</span>
+      <span class="lore-div">·</span>
+      <span>Now — Discover the missile's origins. Seize the AdvantEDGE facility. Escape Tabor.</span>
+    </p>
+  </div>
+
+  <!-- WHAT WE TRADE -->
+  <section class="section-trade">
+    <div class="section-inner">
+      <div class="section-label">Trade categories</div>
+      <h2 class="section-heading">Every item that moves through Tabor.</h2>
+      <div class="trade-grid">
+
+        <div class="trade-item">
+          <img class="trade-icon" src="emoji/firearms.png" alt="Firearms" />
+          <h3>Firearms</h3>
+          <p>AK-74, AKS-74U, VSS, MP5, M4 Carbine, Glock 17, SCAR-L, M249, AWM. Basically whatever's in the trader lineup, buy, trade, or sell it in TTM.</p>
+        </div>
+
+        <div class="trade-item">
+          <img class="trade-icon" src="emoji/attachments.png" alt="Attachments" />
+          <h3>Attachments</h3>
+          <p>Suppressors, optics, grips. Slap the wrong one on and your recoil and ADS speed both suffer, so get it right.</p>
+        </div>
+
+        <div class="trade-item">
+          <img class="trade-icon" src="emoji/equipment.png" alt="Equipment" />
+          <h3>Equipment</h3>
+          <p>Rigs, backpacks, helmets. Some you just buy off Minty Tactical, some you gotta pull off a boss like The Collector. Ragnar Backpack, Krtek mask, Helmet Mich, that kind of stuff.</p>
+        </div>
+
+        <div class="trade-item">
+          <img class="trade-icon" src="emoji/medical.png" alt="Medical Supplies" />
+          <h3>Medical Supplies</h3>
+          <p>NRS, Promedol, bandages, painkillers. Heal the limb that's actually hurt or you're wasting it, that's just how Tabor's health system works.</p>
+        </div>
+
+        <div class="trade-item">
+          <img class="trade-icon" src="emoji/loot.png" alt="Loot &amp; Junk" />
+          <h3>Loot &amp; Junk</h3>
+          <p>High value loot items and junk items pulled from Chodov Mall, the Silo, Matka Miest Underground. If it spawned there, somebody in here's after it.</p>
+        </div>
+
+        <div class="trade-item">
+          <img class="trade-icon" src="emoji/streamer.png" alt="Streamer Items" />
+          <h3>Streamer Items</h3>
+          <p>The rare stuff named after actual Tabor streamers. Yorick's Skull, LSToast's Toast. Yorick's Skull's the one that opens the House of Scott vault on Matka Miest.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- THE ZONE -->
+  <section class="section-zone">
+    <div class="section-inner">
+      <div class="zone-head">
+        <div class="zone-head-text">
+          <div class="section-label">Know the zone</div>
+          <h2 class="section-heading">You're raiding. Know where you're going.</h2>
+        </div>
+        <figure class="hl-figure" data-hairline="terrain" data-label="Interactive isometric terrain. Move your pointer over it and the pillars rise.">
+          <div class="hl-stage"></div>
+          <figcaption class="hl-caption">Island of Tabor, in relief</figcaption>
+        </figure>
+      </div>
+      <div class="zone-grid">
+        <div class="zone-card">
+          <div class="zone-name">Island of Tabor</div>
+          <p>A 1 km² coastal island with a science lab, prison, church, lighthouse, missile blast zone, and mansion. Post-nuke radiation pockets and scattered faction forces. 6 exfil points, 24 spawn points.</p>
+        </div>
+        <div class="zone-card">
+          <div class="zone-name">Missile Silo</div>
+          <p>The most contested location. Tight corridors, Elite Fenix presence, and the best loot in the game. Teams wipe here constantly.</p>
+        </div>
+        <div class="zone-card">
+          <div class="zone-name">Matka Miest</div>
+          <p>Known as "Mother of All Cities." Urban sprawl with a deep underground layer and sewers. Multiple floors, multiple entry points, and dark AdvantEDGE experiment history beneath the streets.</p>
+        </div>
+        <div class="zone-card">
+          <div class="zone-name">Chodov Mall</div>
+          <p>The only map where ZERO FOXTROT spawn. Wide open sections broken up by store interiors. Elite Zero Foxtrot AI carry some of the best loot in the game — but they hit hard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY JOIN -->
+  <section class="section-why">
+    <div class="section-inner section-inner--split">
+      <div class="why-text">
+        <div class="section-label">Why TTM</div>
+        <h2 class="section-heading">Built by players.<br>Run for players.</h2>
+        <ul class="why-list">
+          <li>
+            <span class="why-bullet">—</span>
+            <div><strong>Verified trader rep.</strong> Vouches and history so you know who you're dealing with before you hand over your secure container loot.</div>
+          </li>
+          <li>
+            <span class="why-bullet">—</span>
+            <div><strong>Organized by category.</strong> Firearms, attachments, meds, equipment, loot — every channel has its lane. Find what you need fast.</div>
+          </li>
+          <li>
+            <span class="why-bullet">—</span>
+            <div><strong>Wipe-ready community.</strong> When Combat Waffle drops a wipe, the market adapts. Early-wipe trade, mid-wipe gear, late-wipe meta — we cover it all.</div>
+          </li>
+          <li>
+            <span class="why-bullet">—</span>
+            <div><strong>Dispute resolution.</strong> Scammers get banned. Mods have authority and a process. The market protects fair dealing.</div>
+          </li>
+          <li>
+            <span class="why-bullet">—</span>
+            <div><strong>Weekly giveaways.</strong> Every week we run community giveaways — free loot, gear, and more. Active members win.</div>
+          </li>
+        </ul>
+        <figure class="hl-figure hl-figure--vault" data-hairline="vault" data-label="Interactive isometric vault door. Move your pointer over it to turn the lock.">
+          <div class="hl-stage"></div>
+          <figcaption class="hl-caption">House of Scott vault. Yorick's Skull opens it.</figcaption>
+        </figure>
+      </div>
+      <div class="why-quote">
+        <div class="faction-block">
+          <div class="faction-label">Factions active in Tabor</div>
+          <div class="faction">
+            <span class="faction-tag volk">VOLK</span>
+            <span>Born from outrage over government experiments on Russian civilians. After seizing the Russian capital, VOLK pushed west — believing TABOR is ground zero and that the GHOSTS are covering up the evidence.</span>
+          </div>
+          <div class="faction">
+            <span class="faction-tag ghosts">GHOSTS</span>
+            <span>Remnants of NATO Special Forces, refusing to surrender Tabor. They believe VOLK is a secret arm of the Russian military aiming to build a greater Russia — and that's you.</span>
+          </div>
+          <div class="faction">
+            <span class="faction-tag fenix">FENIX</span>
+            <span>Local rebels who rose up against VOLK and outside oppressors. AI-controlled, hostile to players. Elites carry high-tier loot and are hard to kill.</span>
+          </div>
+          <div class="faction">
+            <span class="faction-tag" style="background:#555;color:#eee;">ZERO FOXTROT</span>
+            <span>Former VOLK and GHOSTS who went rogue. Found only in Chodov Mall. Allies to no one — better loot and harder to kill than standard FENIX.</span>
+          </div>
+        </div>
+        <blockquote>
+          "Trust no one. #TTM."
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- SURVIVAL NOTE -->
+  <div class="survival-strip">
+    <div class="section-inner">
+      <p class="survival-text">
+        <span class="survival-label">Survive the raid →</span>
+        Track your <strong>Health · Hunger · Thirst · Stamina · Weight</strong> at all times. Limb damage requires targeted healing. Stats persist between sessions — recover in your Personal Bunker.
+      </p>
+    </div>
+  </div>
+
+
+  <!-- TIKTOK PREVIEW -->
+  <section class="section-partner">
+    <div class="section-inner section-inner--partner">
+      <div class="partner-label">Our Partners</div>
+      <div class="partner-card">
+        <div class="partner-info">
+          <span class="partner-name">Protuber</span>
+          <span class="partner-desc">Official TTM partner. Use our code at checkout for an exclusive discount.</span>
+        </div>
+        <div class="partner-code-block">
+          <span class="partner-code-label">5% OFF</span>
+          <span class="partner-code">CODE: PPTVR5_PVEVR</span>
+        </div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-info">
+          <span class="partner-name">KIWI design</span>
+          <span class="partner-desc">Official TTM partner. Use our code at checkout for an exclusive discount. <a href="https://www.kiwidesign.com/?ref=TheTaborMarket" target="_blank" rel="noopener" class="partner-link">Visit KIWI design</a></span>
+        </div>
+        <div class="partner-code-block">
+          <span class="partner-code-label">10% OFF</span>
+          <span class="partner-code">CODE: KIWI_TTM10</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tiktok">
+    <div class="section-inner">
+      <div class="section-label">Latest from TikTok</div>
+      <h2 class="section-heading">See TTM in action.</h2>
+      <div class="video-carousel-wrap">
+        <div class="video-carousel" id="videoCarousel">
+          <!-- Slide 1 -->
+          <div class="video-slide active" data-index="0">
+            <video class="ttm-video" id="slide1Video" src="ttm_preview.mp4" controls playsinline loop muted></video>
+          </div>
+          <!-- Slide 2 -->
+          <div class="video-slide" data-index="1">
+            <div class="video-slide-inner">
+              <video class="ttm-video" src="neoblade_preview.mp4" controls playsinline loop></video>
+              <div class="video-side-btn">
+                <a href="https://www.tiktok.com/@neobladevr" target="_blank" rel="noopener" class="tiktok-cta-btn">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.24 8.24 0 0 0 4.83 1.55V6.79a4.85 4.85 0 0 1-1.06-.1z"/></svg>
+                  View on TikTok<br>@neobladevr
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Arrow nav -->
+        <div class="carousel-controls">
+          <button class="carousel-arrow carousel-arrow--left" id="carouselPrev" aria-label="Previous video">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel-dots">
+            <button type="button" class="carousel-dot active" data-dot="0" aria-label="Show video 1"></button>
+            <button type="button" class="carousel-dot" data-dot="1" aria-label="Show video 2"></button>
+          </div>
+          <button class="carousel-arrow carousel-arrow--right" id="carouselNext" aria-label="Next video">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIALS -->
+  <section class="section-join">
+    <div class="section-join-header">
+      <div class="section-inner">
+        <div class="section-label">Find us</div>
+        <h2 class="section-heading">The market is open.</h2>
+        <p class="join-sub">Pick your channel. The trading floor is live.</p>
+      </div>
+    </div>
+    <div class="section-join-banner"></div>
+    <div class="section-join-cards">
+    <div class="section-inner">
+      <div class="socials-grid">
+        <a href="https://discord.gg/wPSBreufM5" target="_blank" rel="noopener" class="social-card social-card--discord">
+          <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+          <div class="social-info">
+            <span class="social-name">Discord</span>
+            <span class="social-handle">The Tabor Market</span>
+          </div>
+          <span class="social-arrow">→</span>
+        </a>
+
+        <a href="https://www.tiktok.com/@thetaborm.arket?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener" class="social-card social-card--tiktok">
+          <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.2 8.2 0 0 0 4.77 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/>
+          </svg>
+          <div class="social-info">
+            <span class="social-name">TikTok</span>
+            <span class="social-handle">@tabormarket</span>
+          </div>
+          <span class="social-arrow">→</span>
+        </a>
+
+        <a href="https://www.youtube.com/channel/UCFPIvIfFXMigEsxB6tSofhA" target="_blank" rel="noopener" class="social-card social-card--youtube">
+          <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          <div class="social-info">
+            <span class="social-name">YouTube</span>
+            <span class="social-handle">@tabormarket</span>
+          </div>
+          <span class="social-arrow">→</span>
+        </a>
+
+        <a href="https://www.twitch.tv/thetabormarket" target="_blank" rel="noopener" class="social-card social-card--twitch">
+          <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/>
+          </svg>
+          <div class="social-info">
+            <span class="social-name">Twitch</span>
+            <span class="social-handle">@tabormarket</span>
+          </div>
+          <span class="social-arrow">→</span>
+        </a>
+      </div>
+
+      <div class="join-cta-block">
+        <a href="https://discord.gg/wPSBreufM5" target="_blank" rel="noopener" class="join-btn">
+          Join The Tabor Market
+        </a>
+        <p class="join-fine">Free to join. Active every day. Wipe or no wipe.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- BAN APPEAL -->
+  <section class="section-appeal" id="ban-appeal">
+    <div class="section-inner">
+      <div class="section-label">Second chances</div>
+      <h2 class="section-heading">Submit a ban appeal.</h2>
+      <p class="appeal-sub">
+        Banned from the server and think it was a mistake, or ready to make things right?
+        Fill out the appeal below and staff will review it.
+      </p>
+      <button type="button" class="hero-btn appeal-open-btn" id="appealOpenBtn">
+        Submit an Appeal <span class="btn-arrow">→</span>
+      </button>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- BAN APPEAL MODAL -->
+  <div class="appeal-modal-overlay" id="appealModalOverlay" hidden>
+    <div class="appeal-modal" role="dialog" aria-modal="true" aria-labelledby="appealModalTitle">
+      <button type="button" class="appeal-modal-close" id="appealModalClose" aria-label="Close">&times;</button>
+
+      <!-- LOGIN GATE — must sign in with Discord before appealing -->
+      <div class="appeal-modal-body" id="appealLoginGate">
+        <p class="appeal-modal-eyebrow">Ban Appeal</p>
+        <h3 class="appeal-modal-title">Sign in with Discord to continue.</h3>
+        <p class="appeal-sub" style="margin-top:0;">
+          We verify your identity through Discord so we know exactly who's appealing. Log in below to start your appeal.
+        </p>
+        <button type="button" class="hero-btn appeal-discord-login-btn" id="discordLoginBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-4px;margin-right:8px;">
+            <path d="M20.317 4.369A19.79 19.79 0 0 0 15.885 3c-.211.375-.457.881-.628 1.283a18.27 18.27 0 0 0-5.514 0A12.6 12.6 0 0 0 9.115 3a19.74 19.74 0 0 0-4.435 1.372C1.42 9.037.5 13.58.955 18.058a19.9 19.9 0 0 0 5.993 3.03c.483-.66.913-1.36 1.284-2.098a12.9 12.9 0 0 1-2.023-.975c.17-.124.336-.253.497-.386 3.902 1.804 8.13 1.804 11.986 0 .162.133.328.262.497.386-.642.383-1.323.71-2.023.976.371.737.8 1.437 1.284 2.098a19.87 19.87 0 0 0 5.994-3.03c.535-5.19-.83-9.694-3.127-13.69ZM8.802 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.955 2.418-2.157 2.418Zm6.395 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/>
+          </svg>
+          Login with Discord
+        </button>
+        <p class="appeal-error" id="appealLoginError" hidden></p>
+      </div>
+
+      <div class="appeal-modal-body" id="appealModalForm" hidden>
+        <p class="appeal-modal-eyebrow">Ban Appeal</p>
+        <h3 class="appeal-modal-title" id="appealModalTitle">Tell us why you should be unbanned.</h3>
+
+        <div class="appeal-logged-in-banner" id="appealLoggedInBanner">
+          <img id="appealDiscordAvatar" class="appeal-discord-avatar" alt="" />
+          <span>Logged in as <strong id="appealDiscordTag">—</strong></span>
+          <button type="button" class="appeal-logout-link" id="appealLogoutBtn">Not you?</button>
+        </div>
+
+        <form id="appealForm" novalidate>
+          <label class="appeal-field">
+            <span class="appeal-label">Discord UID (verified via login)</span>
+            <input type="text" name="uid" id="appealUid" class="appeal-input" readonly />
+          </label>
+
+          <label class="appeal-field">
+            <span class="appeal-label">When were you banned? <em>required</em></span>
+            <input type="text" name="bannedWhen" id="appealBannedWhen" class="appeal-input" placeholder="e.g. 2 weeks ago, or a rough date" required />
+          </label>
+
+          <label class="appeal-field">
+            <span class="appeal-label">Why do you want to appeal your ban? <em>required</em></span>
+            <textarea name="reason" id="appealReason" class="appeal-input appeal-textarea" maxlength="1000" required></textarea>
+          </label>
+
+          <label class="appeal-field">
+            <span class="appeal-label">What has changed since your ban? <em>required</em></span>
+            <textarea name="changed" id="appealChanged" class="appeal-input appeal-textarea" maxlength="1000" required></textarea>
+          </label>
+
+          <label class="appeal-field">
+            <span class="appeal-label">Anything else you want staff to know? <em>optional</em></span>
+            <textarea name="extra" id="appealExtra" class="appeal-input appeal-textarea" maxlength="500"></textarea>
+          </label>
+
+          <p class="appeal-error" id="appealError" hidden></p>
+
+          <button type="submit" class="hero-btn appeal-submit-btn" id="appealSubmitBtn">
+            Finalize &amp; Send Appeal <span class="btn-arrow">→</span>
+          </button>
+        </form>
+      </div>
+
+      <div class="appeal-modal-success" id="appealSuccess" hidden>
+        <p class="appeal-success-icon">✓</p>
+        <h3>Appeal submitted.</h3>
+        <p>Staff have received your appeal and will review it. You'll be contacted through Discord.</p>
+        <button type="button" class="hero-btn" id="appealSuccessClose">Close <span class="btn-arrow">→</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="footer-mark">TMK–01 · MMXXVI</span>
+    <span class="footer-title">The Tabor Market</span>
+    <span class="footer-note">Fan community. Not affiliated with Combat Waffle Studios.</span>
+  </footer>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/SplitText.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="main.js?v=3" defer></script>
+  <script src="enhance.js?v=3" defer></script>
+  <script type="module" src="figures.js?v=3"></script>
+  <script>
+    (function() {
+      // Autoplay slide 1 video when scrolled into view
+      var slide1Video = document.getElementById("slide1Video");
+      if (slide1Video) {
+        var videoObs = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) { slide1Video.play(); }
+            else { slide1Video.pause(); }
+          });
+        }, { threshold: 0.5 });
+        videoObs.observe(slide1Video);
+      }
+
+      var slides = document.querySelectorAll(".video-slide");
+      var dots = document.querySelectorAll(".carousel-dot");
+      var current = 0;
+      function goTo(idx) {
+        var curVid = slides[current].querySelector("video");
+        if (curVid) curVid.pause();
+        slides[current].classList.remove("active");
+        dots[current].classList.remove("active");
+        current = (idx + slides.length) % slides.length;
+        slides[current].classList.add("active");
+        dots[current].classList.add("active");
+      }
+      document.getElementById("carouselNext").addEventListener("click", function() { goTo(current + 1); });
+      document.getElementById("carouselPrev").addEventListener("click", function() { goTo(current - 1); });
+      document.querySelectorAll(".carousel-dot").forEach(function(dot) {
+        dot.addEventListener("click", function() { goTo(parseInt(dot.dataset.dot)); });
+      });
+    })();
+  </script>
+</body>
+</html>
